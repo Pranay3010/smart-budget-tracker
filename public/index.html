@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Smart Budget Tracker</title>
+<link rel="stylesheet" href="style.css" />
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<div class="app">
+<aside class="sidebar">
+<h1>SmartBudget</h1>
+<p>Track. Save. Grow.</p>
+
+
+<div class="balance-card">
+<h3>Balance</h3>
+<div id="balance">₹0</div>
+<div class="mini">
+<span id="income">Income: ₹0</span>
+<span id="expense">Expense: ₹0</span>
+</div>
+</div>
+
+
+<form id="quickForm">
+<select id="quickType">
+<option value="income">Income</option>
+<option value="expense">Expense</option>
+</select>
+<input id="quickAmt" type="number" placeholder="Amount" required>
+<input id="quickCat" placeholder="Category" required>
+<button id="addTransaction">Add Transaction</button>
+</form>
+</aside>
+
+
+<main class="main">
+<h2>Transactions</h2>
+<ul id="txList"></ul>
+
+
+<canvas id="spendChart"></canvas>
+</main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
